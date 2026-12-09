@@ -55,8 +55,8 @@ wix extension add -g WixToolset.Util.wixext/5.0.2
 Ўзи етарли нусха ва MSI ни йиғиш:
 
 ```bash
-powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.4.0
-powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.4.0 -Arch arm64
+powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.4.1
+powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.4.1 -Arch arm64
 ```
 
 Натижа — `dist\Kadr-<версия>-x64.msi` ва `dist\Kadr-<версия>-arm64.msi`, ҳар бирининг ёнида қўлда текшириш учун
@@ -65,7 +65,7 @@ powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.4.0 -Arc
 
 MSI ҳамма тиллар учун битта: пакет ҳар бир тилда йиғилади, асос инглиз тили, қолганлари эса унга тил
 трансформалари бўлиб жойлаштирилади. Ўрнатиш ойнасининг тилини Windows Installer ўзи тизим тилига кўра танлайди;
-танимаган тизимга асос тегади. Мажбуран — `msiexec /i Kadr-1.4.0-x64.msi TRANSFORMS=":1049"`.
+танимаган тизимга асос тегади. Мажбуран — `msiexec /i Kadr-1.4.1-x64.msi TRANSFORMS=":1049"`.
 
 ## Релиз чиқариш
 

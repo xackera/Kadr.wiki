@@ -56,8 +56,8 @@ wix extension add -g WixToolset.Util.wixext/5.0.2
 Building the self-contained publication and the MSI:
 
 ```bash
-powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.4.0
-powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.4.0 -Arch arm64
+powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.4.1
+powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.4.1 -Arch arm64
 ```
 
 The result is `dist\Kadr-<version>-x64.msi` and `dist\Kadr-<version>-arm64.msi`, with a `.sha256` next to each
@@ -67,7 +67,7 @@ one for checking by hand. The ARM64 build is cross-compiled on an ordinary x64 c
 There is one MSI for every language: the package is built in each language, English is the base one, and the
 others are put into it as language transforms. Windows Installer chooses the language of the setup window itself,
 by the language of the system; a system it does not know gets the base one. To force it —
-`msiexec /i Kadr-1.4.0-x64.msi TRANSFORMS=":1049"`.
+`msiexec /i Kadr-1.4.1-x64.msi TRANSFORMS=":1049"`.
 
 ## Making a release
 

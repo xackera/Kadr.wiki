@@ -55,8 +55,8 @@ wix extension add -g WixToolset.Util.wixext/5.0.2
 Özi yetarli nusxa va MSI ni yiğiş:
 
 ```bash
-powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.4.0
-powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.4.0 -Arch arm64
+powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.4.1
+powershell -ExecutionPolicy Bypass -File installer\build.ps1 -Version 1.4.1 -Arch arm64
 ```
 
 Natija — `dist\Kadr-<versiya>-x64.msi` va `dist\Kadr-<versiya>-arm64.msi`, har birining yonida qölda tekşiriş
@@ -65,7 +65,7 @@ ham, `Kadr.exe` ga ham yoziladi.
 
 MSI hamma tillar uçun bitta: paket har bir tilda yiğiladi, asos ingliz tili, qolganlari esa unga til
 transformalari bölib joylaştiriladi. Örnatiş oynasining tilini Windows Installer özi tizim tiliga köra tanlaydi;
-tanimagan tizimga asos tegadi. Majburan — `msiexec /i Kadr-1.4.0-x64.msi TRANSFORMS=":1049"`.
+tanimagan tizimga asos tegadi. Majburan — `msiexec /i Kadr-1.4.1-x64.msi TRANSFORMS=":1049"`.
 
 ## Reliz çiqariş
 
