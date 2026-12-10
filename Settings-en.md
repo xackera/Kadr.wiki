@@ -5,6 +5,8 @@
 The settings window: the tray menu → **Settings**, or starting Kadr from the Start menu. Changes are applied and
 saved at once; there is no "Save" button.
 
+![The interface language changes without a restart](https://raw.githubusercontent.com/xackera/Kadr/main/assets/demo/language.gif)
+
 ## General
 
 - **Interface language** — Russian, English, Uzbek in the new Latin script (the 2026 alphabet) or Uzbek in

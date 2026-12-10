@@ -7,6 +7,8 @@ Kadr ekranning tanlangan sohasini MP4 ga yozadi (video H.264, tovuş AAC) — bu
 messenjerlarga töğri keladi. Tizim va mikrofon tovuşini yoziş, kadrga veb-kamera qöşiş va siçqon bosişlarini
 yoritiş mumkin.
 
+![Sohani boşqaruv paneli bilan yoziş](https://raw.githubusercontent.com/xackera/Kadr/main/assets/demo/video.gif)
+
 ## Qanday yoziladi
 
 1. `Ctrl+Shift+PrtScr` ni bosing (yoki trey menyusi → **Video yozib oliş**).

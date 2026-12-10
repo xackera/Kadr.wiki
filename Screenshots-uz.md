@@ -3,6 +3,8 @@
 [Русский](Скриншоты) · [English](Screenshots-en) · **Özbekça** · [Ўзбекча](Screenshots-uz-Cyrl) ·
 [Boş sahifa](Home-uz)
 
+![Soha skrinşoti va ekran ustidagi muharrir](https://raw.githubusercontent.com/xackera/Kadr/main/assets/demo/editor.gif)
+
 ## Tört rejim
 
 | Rejim | Odatdagi tugmalar | Nima böladi |

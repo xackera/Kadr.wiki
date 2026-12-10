@@ -6,6 +6,8 @@
 Ekranga siğmaydigan narsani oladi: uzun veb-sahifa, yozişmalar, hujjat, jadval. Kadr tarkibni siçqon ğildiragi
 bilan özi aylantiradi va kadrlarni bitta uzun rasmga ulaydi.
 
+![Avtomatik aylantiriş va kadrlarni bitta rasmga ulaş](https://raw.githubusercontent.com/xackera/Kadr/main/assets/demo/scrolling.gif)
+
 ## Qanday qilinadi
 
 1. Rejimni boşlang: trey menyusi → **Davomiy skrinşot oliş**, tanlaş panelidagi tugma (treydagi belgiçani çap

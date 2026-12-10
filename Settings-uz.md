@@ -6,6 +6,8 @@
 Sozlamalar oynasi: trey menyusi → **Sozlamalar** yoki Kadr ni «Start» menyusidan işga tuşiriş. Özgarişlar
 darhol qöllanadi va saqlanadi, «Saqlaş» tugmasi yöq.
 
+![Interfeys tili qayta işga tuşirmasdan özgaradi](https://raw.githubusercontent.com/xackera/Kadr/main/assets/demo/language.gif)
+
 ## Umumiy
 
 - **Interfeys tili** — rus, ingliz, özbek yangi lotin yozuvida (2026-yil alifbosi) yoki özbek kirill yozuvida.

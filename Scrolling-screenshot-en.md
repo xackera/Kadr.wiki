@@ -6,6 +6,8 @@
 It captures what does not fit on the screen: a long web page, a conversation, a document, a table. Kadr scrolls
 the content by the mouse wheel itself and stitches the frames into one long picture.
 
+![Auto-scrolling and stitching the frames into one image](https://raw.githubusercontent.com/xackera/Kadr/main/assets/demo/scrolling.gif)
+
 ## How to do it
 
 1. Start the mode: the tray menu → **Scrolling screenshot**, the button on the choice panel (a left click on the

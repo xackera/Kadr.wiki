@@ -3,6 +3,8 @@
 [Русский](Скриншоты) · [English](Screenshots-en) · [Özbekça](Screenshots-uz) · **Ўзбекча** ·
 [Бош саҳифа](Home-uz-Cyrl)
 
+![Соҳа скриншоти ва экран устидаги муҳаррир](https://raw.githubusercontent.com/xackera/Kadr/main/assets/demo/editor.gif)
+
 ## Тўрт режим
 
 | Режим | Одатдаги тугмалар | Нима бўлади |

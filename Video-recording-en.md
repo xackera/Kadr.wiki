@@ -7,6 +7,8 @@ Kadr records the selected region of the screen into MP4 (H.264 video, AAC sound)
 and suits messengers. System and microphone sound can be recorded, a webcam can be added to the frame and mouse
 clicks can be highlighted.
 
+![Recording an area with the control panel](https://raw.githubusercontent.com/xackera/Kadr/main/assets/demo/video.gif)
+
 ## How to record
 
 1. Press `Ctrl+Shift+PrtScr` (or the tray menu → **Record video**).

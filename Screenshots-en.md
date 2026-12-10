@@ -3,6 +3,8 @@
 [Русский](Скриншоты) · **English** · [Özbekça](Screenshots-uz) · [Ўзбекча](Screenshots-uz-Cyrl) ·
 [Home](Home-en)
 
+![Region screenshot and the editor over the screen](https://raw.githubusercontent.com/xackera/Kadr/main/assets/demo/editor.gif)
+
 ## Four modes
 
 | Mode | Default keys | What happens |
